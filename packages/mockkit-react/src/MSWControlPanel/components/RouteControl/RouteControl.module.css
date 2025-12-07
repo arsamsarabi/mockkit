@@ -1,0 +1,52 @@
+.routeItem {
+  padding: 0.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.routeId {
+  word-break: break-word;
+  font-family: monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.modeRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modeLabel {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.modeSelect {
+  width: 120px;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  background-color: white;
+  cursor: pointer;
+}
+
+.modeSelect:focus {
+  outline: 2px solid #4caf50;
+  outline-offset: 2px;
+}

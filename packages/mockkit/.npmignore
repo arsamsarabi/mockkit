@@ -1,0 +1,47 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+
+# Development files
+tsup.config.ts
+tsconfig.json
+.vscode/
+.idea/
+
+# Test files
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+__tests__/
+tests/
+
+# Build artifacts (keep dist/)
+*.tsbuildinfo
+
+# Documentation (keep README.md and CHANGELOG.md)
+documents/
+*.md
+!README.md
+!CHANGELOG.md
+
+# Git
+.git/
+.gitignore
+
+# Examples (keep for reference but don't publish)
+examples/
+
+# Config files
+.eslintrc*
+.prettierrc*
+.editorconfig
+
+# Dependencies
+node_modules/
+
+# Misc
+.DS_Store
+*.log
+

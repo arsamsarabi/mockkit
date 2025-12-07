@@ -1,0 +1,64 @@
+{
+	"name": "@arsams/mockkit-react",
+	"version": "0.0.1",
+	"description": "React integrations for @arsams/mockkit - hooks and control panel components",
+	"keywords": [
+		"msw",
+		"mocking",
+		"api",
+		"testing",
+		"mock-service-worker",
+		"react"
+	],
+	"author": "Arsam",
+	"license": "MIT",
+	"main": "./dist/index.js",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.mjs",
+			"require": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist",
+		"README.md"
+	],
+	"sideEffects": [
+		"**/*.css"
+	],
+	"dependencies": {
+		"@arsams/mockkit": "workspace:*",
+		"@nanostores/react": "^1.0.0",
+		"nanostores": "^1.1.0"
+	},
+	"peerDependencies": {
+		"react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+		"react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+	},
+	"devDependencies": {
+		"@repo/eslint-config": "workspace:*",
+		"@repo/typescript-config": "workspace:*",
+		"@types/react": "^18.0.0",
+		"@types/react-dom": "^18.0.0",
+		"tsup": "^8.0.0",
+		"typescript": "^5.0.0"
+	},
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/arsams/mockkit.git"
+	},
+	"bugs": {
+		"url": "https://github.com/arsams/mockkit/issues"
+	},
+	"homepage": "https://github.com/arsams/mockkit#readme",
+	"publishConfig": {
+		"access": "public"
+	}
+}

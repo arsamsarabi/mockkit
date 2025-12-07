@@ -1,0 +1,78 @@
+{
+	"name": "@arsams/mockkit",
+	"version": "0.0.1",
+	"description": "Framework-agnostic toolkit for MSW mocking.",
+	"keywords": [
+		"msw",
+		"mocking",
+		"api",
+		"testing",
+		"mock-service-worker",
+		"framework-agnostic"
+	],
+	"author": "Arsam",
+	"license": "MIT",
+	"main": "./dist/index.js",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.mjs",
+			"require": "./dist/index.js"
+		},
+		"./browser": {
+			"types": "./dist/browser.d.ts",
+			"import": "./dist/browser.mjs",
+			"require": "./dist/browser.js"
+		},
+		"./node": {
+			"types": "./dist/node.d.ts",
+			"import": "./dist/node.mjs",
+			"require": "./dist/node.js"
+		}
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"CHANGELOG.md"
+	],
+	"sideEffects": [
+		"**/*.css"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/arsams/mockkit.git"
+	},
+	"bugs": {
+		"url": "https://github.com/arsams/mockkit/issues"
+	},
+	"homepage": "https://github.com/arsams/mockkit#readme",
+	"publishConfig": {
+		"access": "public"
+	},
+	"dependencies": {
+		"@nanostores/persistent": "^1.2.0",
+		"dayjs": "^1.11.19",
+		"msw": "^2.0.11",
+		"nanostores": "^1.1.0"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.1",
+		"@eslint/json": "^0.14.0",
+		"@eslint/markdown": "^7.5.1",
+		"@repo/eslint-config": "workspace:*",
+		"@repo/typescript-config": "workspace:*",
+		"@types/node": "^24.10.1",
+		"eslint": "^9.39.1",
+		"globals": "^16.5.0",
+		"prettier": "^3.7.4",
+		"tsup": "^8.0.0",
+		"typescript": "^5.0.0",
+		"typescript-eslint": "^8.48.1"
+	}
+}
